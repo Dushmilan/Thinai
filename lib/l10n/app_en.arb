@@ -1722,6 +1722,45 @@
     }
   },
   "mcpConsentConnect": "Connect",
+  "mcpToolPermissionTitle": "Allow this tool?",
+  "mcpToolPermissionBody": "{tool} on {server} wants to run with these arguments:",
+  "@mcpToolPermissionBody": {
+    "placeholders": {
+      "tool": {
+        "type": "String"
+      },
+      "server": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpToolPermissionArguments": "Arguments",
+  "mcpToolPermissionDeny": "Deny",
+  "mcpToolPermissionAllowOnce": "Allow once",
+  "mcpToolPermissionAlwaysAllow": "Always allow",
+  "mcpToolCalling": "Calling {tool} on {server}…",
+  "@mcpToolCalling": {
+    "placeholders": {
+      "tool": {
+        "type": "String"
+      },
+      "server": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpToolsUsed": "Used {tools}",
+  "@mcpToolsUsed": {
+    "placeholders": {
+      "tools": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpToolPermissions": "Tool permissions",
+  "mcpToolPermissionsHint": "Tools allowed without asking. Revoke one to be asked again.",
+  "mcpNoToolGrants": "No tools allowed yet.",
+  "mcpRevokeGrant": "Revoke permission",
   "mcpDeleteServer": "Delete server",
   "mcpDeleteConfirm": "Delete {name}? Its saved token is removed too.",
   "@mcpDeleteConfirm": {
